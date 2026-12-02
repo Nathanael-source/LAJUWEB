@@ -172,3 +172,12 @@ document.addEventListener("keydown", (event) => {
   );
   closeStudyPopup(activePopup, trigger);
 });
+
+      try {
+        const savedTheme = localStorage.getItem("lajuweb-theme");
+        document.documentElement.dataset.theme =
+          savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+        console.error("Preferensi tema tidak dapat dibaca.", error);
+      }
