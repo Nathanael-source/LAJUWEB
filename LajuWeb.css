@@ -7,9 +7,9 @@
   --line: #353c30;
   --lime: #c8f34a;
   --lime-deep: #94bd24;
-  --serif: "Playfair Display", serif;
-  --sans: "DM Sans", sans-serif;
-  --display: "Space Grotesk", sans-serif;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: Arial, Helvetica, sans-serif;
+  --display: Arial, Helvetica, sans-serif;
 }
 * {
   box-sizing: border-box;
@@ -514,7 +514,7 @@ header {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 13px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
 }
 .values span {
@@ -568,7 +568,7 @@ header {
 .status {
   padding: 0;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 14px;
 }
 .contact {
   padding: 48px 0;
@@ -4321,6 +4321,7 @@ html[data-theme="light"] body {
 
 #layanan .card p {
   padding: 0;
+  font-size: 15px;
 }
 
 #layanan .card a {
@@ -4990,5 +4991,561 @@ html[data-theme="light"] body {
 
   .study-preview-contact > a {
     justify-self: start;
+  }
+}
+
+:root {
+  --font-body: 1rem;
+  --font-ui: 0.875rem;
+  --font-caption: 0.8125rem;
+}
+
+body {
+  font-size: var(--font-body);
+  line-height: 1.65;
+}
+
+.links {
+  font-size: var(--font-ui);
+}
+
+.links .cta,
+.theme-toggle,
+main .button {
+  min-height: 44px;
+  font-size: var(--font-ui);
+}
+
+.strip .shell,
+.strip b,
+.card .index,
+.process .step span {
+  font-size: var(--font-caption);
+}
+
+.hero .lead,
+main .section-head > p,
+.about-copy > p,
+.contact-box > div > p,
+.values {
+  font-size: var(--font-body);
+}
+
+.hero-cover-copy > span {
+  font-size: 11px;
+}
+
+.hero-cover-copy p {
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.hero-cover-copy a {
+  min-height: 44px;
+  font-size: 13px;
+}
+
+main .card p,
+main .step p,
+main .info-card p,
+main .faq-item p {
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+main .card a,
+main .info-card a,
+main .info-card li,
+main .info-card .price span {
+  font-size: var(--font-ui);
+}
+
+main .card a,
+main .info-card a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.info-card h3,
+.process .step h3 {
+  font-size: 21px;
+}
+
+.info-card .index {
+  font-size: var(--font-caption);
+}
+
+.business-info .recommendation-badge {
+  font-size: 12px;
+}
+
+.faq-item summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 18px;
+}
+
+.contact-box .contact-form label {
+  font-size: var(--font-ui);
+}
+
+.contact-box .form-hint {
+  font-size: var(--font-caption);
+}
+
+.contact-box .contact-form input,
+.contact-box .contact-form select,
+.contact-box .contact-form textarea {
+  min-height: 44px;
+  font-size: 18px;
+}
+
+.contact-box .contact-form button {
+  min-height: 48px;
+  padding: 12px 16px;
+  font-size: var(--font-ui);
+}
+
+.footer-row {
+  font-size: var(--font-ui);
+}
+
+#karya .study-overline {
+  font-size: 11px;
+}
+
+#karya .study-overlay p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#karya .study-cover-link {
+  min-height: 44px;
+  font-size: var(--font-ui);
+}
+
+#karya .study-meta h3 {
+  font-size: 19px;
+}
+
+#karya .study-meta p {
+  font-size: 14px;
+}
+
+#karya .study-carousel-status {
+  font-size: var(--font-ui);
+}
+
+#karya .study-carousel-arrow {
+  width: 44px;
+  height: 44px;
+}
+
+@media (max-width: 780px) {
+  .menu {
+    width: 44px;
+    height: 44px;
+  }
+
+  .links {
+    gap: 8px;
+  }
+
+  .links > a:not(.cta) {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  #layanan .section-head > p,
+  .business-info .section-head > p {
+    font-size: var(--font-body);
+  }
+}
+
+@media (min-width: 781px) and (max-width: 1050px) {
+  .links {
+    font-size: clamp(12px, 1.4vw, 14px);
+  }
+}
+
+#karya .study-fashion {
+  --study-paper: #f1e9e4;
+  --study-ink: #392f2d;
+  --study-muted: #74615d;
+  --study-rule: #d7c6bf;
+  --study-accent: #8d5b52;
+  --study-overlay-rgb: 44, 35, 34;
+  --study-cover-accent: #f0c9bd;
+}
+
+.fashion-site {
+  border-color: #d7c6bf;
+  background: #f7f3f0;
+  color: #392f2d;
+}
+
+.fashion-site .study-popup-close {
+  border-color: #d7c6bf;
+  background: #f7f3f0;
+  color: #392f2d;
+}
+
+.fashion-content {
+  font-family: var(--sans);
+}
+
+.fashion-header {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px clamp(18px, 4vw, 48px);
+  border-bottom: 1px solid #e6dcd7;
+  background: #f7f3f0;
+}
+
+.fashion-brand {
+  display: inline-flex;
+  flex-direction: column;
+  color: #392f2d;
+  font: 800 17px/1 var(--display);
+  letter-spacing: 0.16em;
+}
+
+.fashion-brand span {
+  padding-top: 5px;
+  color: #866c66;
+  font: 600 9px/1 var(--sans);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.fashion-header nav {
+  display: flex;
+  gap: clamp(14px, 3vw, 34px);
+}
+
+.fashion-header nav a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: #67524d;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.fashion-header-cta {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding-inline: 14px;
+  border: 1px solid #8d5b52;
+  color: #70443d;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.fashion-hero {
+  display: grid;
+  min-height: 440px;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  background: #eee5e0;
+}
+
+.fashion-hero-copy {
+  padding: clamp(30px, 6vw, 68px);
+}
+
+.fashion-hero-copy > span,
+.fashion-section-heading > div > span,
+.fashion-story > span,
+.fashion-contact > div > span {
+  color: #8d5b52;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.fashion-hero h2,
+.fashion-section-heading h2,
+.fashion-story h2,
+.fashion-contact h2 {
+  padding: 16px 0;
+  color: #392f2d;
+  font: 600 clamp(32px, 4.5vw, 54px)/1.08 var(--display);
+  letter-spacing: -0.045em;
+}
+
+.fashion-hero h2 em,
+.fashion-section-heading h2 em,
+.fashion-story h2 em {
+  color: #8d5b52;
+  font-family: var(--serif);
+  font-weight: 500;
+}
+
+.fashion-hero p,
+.fashion-story p,
+.fashion-contact p {
+  max-width: 42ch;
+  color: #655854;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.fashion-hero > img {
+  width: 100%;
+  height: 100%;
+  min-height: 440px;
+  object-fit: cover;
+}
+
+.fashion-hero-copy > a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 0 16px;
+  background: #70443d;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.fashion-collection {
+  padding: clamp(36px, 6vw, 64px);
+}
+
+.fashion-section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 24px;
+}
+
+.fashion-section-heading h2 {
+  max-width: 620px;
+  padding: 10px 0 0;
+  font-size: clamp(30px, 4vw, 46px);
+}
+
+.fashion-section-heading > p {
+  max-width: 28ch;
+  color: #74615d;
+  font-size: 14px;
+}
+
+.fashion-products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.fashion-products article {
+  padding-bottom: 16px;
+  border-bottom: 1px solid #d7c6bf;
+}
+
+.fashion-products img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 0.9;
+  margin-bottom: 14px;
+  object-fit: cover;
+  background: #eee5e0;
+}
+
+.fashion-products article > span {
+  color: #8d5b52;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.fashion-products h3 {
+  padding: 8px 0 4px;
+  color: #392f2d;
+  font: 700 20px/1.3 var(--display);
+}
+
+.fashion-products p {
+  padding-bottom: 8px;
+  color: #74615d;
+  font-size: 14px;
+}
+
+.fashion-products strong {
+  color: #70443d;
+  font-size: 15px;
+}
+
+.fashion-story {
+  padding: clamp(36px, 6vw, 70px);
+  background: #eee5e0;
+}
+
+.fashion-story h2 {
+  font-size: clamp(32px, 4.5vw, 48px);
+}
+
+.fashion-story p {
+  max-width: 56ch;
+}
+
+.fashion-faq {
+  background: #f7f3f0;
+  color: #392f2d;
+}
+
+.fashion-faq .study-preview-faq-heading > span,
+.fashion-faq .study-preview-faq-list details p {
+  color: #74615d;
+}
+
+.fashion-faq h2 {
+  color: #392f2d;
+}
+
+.fashion-faq .study-preview-faq-list details {
+  border-color: #d7c6bf;
+}
+
+.fashion-faq .study-preview-faq-list summary {
+  color: #392f2d;
+}
+
+.fashion-contact {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: clamp(32px, 6vw, 64px);
+  background: #e6d8d1;
+}
+
+.fashion-contact h2 {
+  padding: 10px 0;
+  font-size: clamp(28px, 4vw, 42px);
+}
+
+.fashion-contact > a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 0 16px;
+  background: #70443d;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.fashion-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px clamp(22px, 4vw, 44px);
+  background: #392f2d;
+  color: #fff;
+}
+
+.fashion-footer span {
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.fashion-footer small {
+  color: #e1d3ce;
+  font-size: 12px;
+}
+
+.fashion-content section[id] {
+  scroll-margin-top: 78px;
+}
+
+@media (max-width: 780px) {
+  .fashion-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .fashion-hero > img {
+    min-height: 300px;
+    max-height: 360px;
+    order: -1;
+  }
+
+  .fashion-products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .fashion-header {
+    min-height: 64px;
+    gap: 10px;
+    padding-inline: 16px 58px;
+  }
+
+  .fashion-header nav {
+    min-width: 0;
+    flex: 1;
+    justify-content: flex-end;
+    gap: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .fashion-header nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .fashion-header nav a {
+    flex: 0 0 auto;
+    padding-inline: 2px;
+    font-size: 12px;
+  }
+
+  .fashion-header-cta {
+    display: none;
+  }
+
+  .fashion-hero > img {
+    min-height: 250px;
+  }
+
+  .fashion-hero-copy,
+  .fashion-collection,
+  .fashion-story,
+  .fashion-contact {
+    padding: 28px 24px;
+  }
+
+  .fashion-hero h2 {
+    font-size: clamp(32px, 8vw, 42px);
+  }
+
+  .fashion-section-heading,
+  .fashion-contact {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .fashion-products {
+    grid-template-columns: 1fr;
+  }
+
+  .fashion-products img {
+    aspect-ratio: 1.1;
   }
 }
